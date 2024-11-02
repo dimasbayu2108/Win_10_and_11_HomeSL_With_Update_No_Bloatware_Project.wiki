@@ -1,0 +1,51 @@
+# berikut ini adalah daftar aplikasi "windows apps" yang dicopot/dihapus:
+- Microsoft Advertising
+- Cortana
+- MSN Weather
+- Get Help
+- Tips (Get Started)
+- Microsoft 3D Viewer
+- Microsoft Office Hub
+- Microsoft Solitaire Collection
+- Sticky Notes
+- Mixed Reality Portal
+- Microsoft Paint
+- Microsoft OneNote
+- Microsoft People
+- Microsoft Screen Sketch
+- Microsoft Skype App
+- Microsoft Wallet
+- Windows Photos
+- Windows Alarms
+- Windows Calculator
+- Windows Camera
+- Windows Mail
+- Feedback Hub
+- Windows Maps
+- Windows Sound Recorder
+- Xbox TCUI
+- Xbox App
+- Xbox Game Overlay
+- Xbox Gaming Overlay
+- Xbox Identity Provider
+- Xbox Speech To Text Overlay
+- Microsoft Your Phone
+- Groove Music
+- Movies & TV
+
+# berikut ini adalah daftar aplikasi "windows apps" yang terpasang:
+- Microsoft Desktop App Installer
+- Microsoft HEIF Image Extension
+- Microsoft NET Native Framework.1.7
+- Microsoft NET Native Framework.2.2
+- Microsoft NET Native Runtime.1.7
+- Microsoft NET Native Runtime.2.2
+- Microsoft Services Store Engagemenet
+- Microsoft Store Purchase App
+- Microsoft UI Xaml 2.0
+- Microsoft VCLibs 140.00 UWPDesktop
+- Microsoft VCLibs 140.00
+- Microsoft VP9VideoExtensions
+- Microsoft WebMediaExtension
+- Microsoft WebpImageExtension
+- Microsoft Windows Store
