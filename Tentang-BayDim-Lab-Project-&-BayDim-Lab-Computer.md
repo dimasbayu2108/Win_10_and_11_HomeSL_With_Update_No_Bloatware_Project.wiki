@@ -17,4 +17,4 @@ setelah hasil dari project windows 8.1 dan windows 10 sesuai rencana, kemudian m
 sejak saat itu, project ini mulai berkembang sampai sekarang dengan berdasarkan pada komentar, saran, masukan, maupun kritik dari pengguna yang telah disampaikan kepada kami. Meskipun dalam pengembangan project ini membutuhkan waktu yang tidak sebentar dan perlu mencoba berkali-kali sampai mendapatkan konfigurasi yang sesuai, tetapi kami berkomitmen untuk menjadikan project ini sesuai dengan misi serta rencana yang telah dibuat sebelumnya. Sehingga dari kami menyampaikan rasa hormat serta terima kasih kepada kalian para pengguna baik laptop maupun komputer karena tanpa bantuan dari kalian mungkin project ini tidak akan seperti sekarang ini. 🙏
 
 # Misi BayDim Lab Project
-BayDim Lab Project memiliki misi yaitu mengembangkan sistem operasi windows yang optimal serta ramah terhadap perangkat terutama dengan spesifikasi minimal.
+BayDim Lab Project memiliki misi yaitu mengembangkan sistem operasi windows yang efisien & optimal serta ramah pada perangkat terutama dengan spesifikasi minimal.
